@@ -1,0 +1,30 @@
+AUTOMATIC SERVING ROBOT WITH VOICE CONTROLLER
+================================================
+
+CORE ELECTRONICS
+1. Arduino UNO – 1
+2. HC-05 Bluetooth module – 1
+3. L298N dual H-bridge motor driver – 1
+4. DC geared motors – 2 (or as required by the chassis)
+5. Robot chassis and wheels – 1 set
+6. Battery pack suitable for the motors and driver – 1
+7. Jumper wires / connecting wires – as required
+8. Power switch – 1
+
+VOICE CONTROL
+9. Android smartphone with Bluetooth
+10. Voice-recognition / Bluetooth terminal app that can send single-character
+    commands over Bluetooth serial:
+    F = Forward, B = Backward, L = Left, R = Right, S = Stop
+
+SERVING MECHANISM (ONLY IF INCLUDED IN YOUR PHYSICAL BUILD)
+11. Tray/platform – 1
+12. Servo motor or suitable actuator – as required
+13. Additional driver / power supply – if required by the selected actuator
+
+NOTES
+- The supplied Arduino sketch controls robot movement through HC-05 serial data.
+- The exact tray actuator, sensors, number of motors, and battery rating were not
+  specified. Confirm these against your actual prototype before purchasing parts.
+- Do not power motors directly from the Arduino 5V pin.
+- Check the HC-05 logic-level requirements and wiring before connecting it.
