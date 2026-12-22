@@ -20,7 +20,7 @@ motor driver.
 - Motor control using Arduino UNO and L298N
 
 ## Hardware
-See [`Components_List.txt`](Components_List.txt) for the component list.
+See [`Components_List.txt`](Components-List.txt) for the component list.
 
 ## Pin connections
 
